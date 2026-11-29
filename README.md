@@ -159,4 +159,12 @@ Each problem is a single `.java` file named after the problem (class name must m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0344-reverse-string](https://github.com/just-anubha/OnDSA-java/tree/main/0344-reverse-string/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0344-reverse-string](https://github.com/just-anubha/OnDSA-java/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
