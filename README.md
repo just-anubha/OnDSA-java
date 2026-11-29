@@ -105,6 +105,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/just-anubha/OnDSA-java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/just-anubha/OnDSA-java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/just-anubha/OnDSA-java/tree/master/0035-search-insert-position) |
@@ -168,6 +169,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/just-anubha/OnDSA-java/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/just-anubha/OnDSA-java/tree/main/0344-reverse-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -175,4 +177,8 @@ Each problem is a single `.java` file named after the problem (class name must m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
