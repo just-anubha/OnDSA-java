@@ -171,6 +171,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/just-anubha/OnDSA-java/tree/main/0125-valid-palindrome/) | Easy |
+| [0205-isomorphic-strings](https://github.com/just-anubha/OnDSA-java/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/just-anubha/OnDSA-java/tree/main/0344-reverse-string/) | Easy |
 | [0796-rotate-string](https://github.com/just-anubha/OnDSA-java/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -186,4 +187,8 @@ Each problem is a single `.java` file named after the problem (class name must m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/just-anubha/OnDSA-java/tree/main/0796-rotate-string/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0205-isomorphic-strings](https://github.com/just-anubha/OnDSA-java/tree/main/0205-isomorphic-strings/) | Easy |
 <!---LeetCode Topics End-->
