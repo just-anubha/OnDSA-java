@@ -119,6 +119,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/just-anubha/OnDSA-java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/just-anubha/OnDSA-java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/just-anubha/OnDSA-java/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1901-find-a-peak-element-ii](https://github.com/just-anubha/OnDSA-java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/just-anubha/OnDSA-java/tree/master/2643-row-with-maximum-ones) |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -138,6 +139,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/just-anubha/OnDSA-java/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/just-anubha/OnDSA-java/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/just-anubha/OnDSA-java/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1901-find-a-peak-element-ii](https://github.com/just-anubha/OnDSA-java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,6 +153,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/just-anubha/OnDSA-java/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/just-anubha/OnDSA-java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/just-anubha/OnDSA-java/tree/master/2643-row-with-maximum-ones) |
 ## Divide and Conquer
 | Problem Name | Difficulty |
