@@ -144,6 +144,7 @@ Each problem is a single `.java` file named after the problem (class name must m
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/just-anubha/OnDSA-java/tree/master/0069-sqrtx) |
+| [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,4 +170,9 @@ Each problem is a single `.java` file named after the problem (class name must m
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/just-anubha/OnDSA-java/tree/main/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/just-anubha/OnDSA-java/tree/main/0344-reverse-string/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/just-anubha/OnDSA-java/tree/main/1903-largest-odd-number-in-string/) | Easy |
 <!---LeetCode Topics End-->
