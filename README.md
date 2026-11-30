@@ -1,20 +1,20 @@
 # 🚀 DSA Sprint: Striver's A2Z Sheet (Java)
 
-> **Dec 1 to Dec 5, 2026** · 5 problems a day · all ⭐⭐⭐ classics included
+> **Dec 4 to Dec 8, 2026** · 5 problems a day · all ⭐⭐⭐ classics included
 
 ![Language](https://img.shields.io/badge/language-Java-orange)
 ![Sheet](https://img.shields.io/badge/Striver%20A2Z-158%2F495%20at%20start-blue)
-![Target](https://img.shields.io/badge/target-core%20E%2FM%20by%20Jan%208-green)
+![Target](https://img.shields.io/badge/target-core%20E%2FM%20by%20Jan%2011-green)
 
 ## 📌 Contents
 
 - [Goal](#-goal)
 - [Rules](#-rules)
-- [Day 1: Binary Search on Answers](#-day-1--mon-dec-1--binary-search-on-answers)
-- [Day 2: Strings + Pow](#-day-2--tue-dec-2--strings--pow)
-- [Day 3: Recursion, implementation + subsequences](#-day-3--wed-dec-3--recursion-implementation--subsequences)
-- [Day 4: Subsets and Combinations](#-day-4--thu-dec-4--subsets-and-combinations)
-- [Day 5: Backtracking classics](#-day-5--fri-dec-5--backtracking-classics)
+- [Day 1: Binary Search on Answers](#-day-1--fri-dec-4--binary-search-on-answers)
+- [Day 2: Strings + Pow](#-day-2--sat-dec-5--strings--pow)
+- [Day 3: Recursion, implementation + subsequences](#-day-3--sun-dec-6--recursion-implementation--subsequences)
+- [Day 4: Subsets and Combinations](#-day-4--mon-dec-7--subsets-and-combinations)
+- [Day 5: Backtracking classics](#-day-5--tue-dec-8--backtracking-classics)
 - [Deferred and parked](#-deferred-and-parked)
 - [Progress tracker](#-progress-tracker)
 - [Re-solve log](#-re-solve-log)
@@ -26,11 +26,11 @@
 
 | | |
 |---|---|
-| **Start (Nov 30)** | 158 / 495 (Easy 60/84, Medium 83/287, Hard 8/109) |
+| **Start (Nov 30, shifted start Dec 4)** | 158 / 495 (Easy 60/84, Medium 83/287, Hard 8/109) |
 | **Daily target** | Exactly 5 problems, in sheet order |
-| **By Dec 5** | Every ⭐⭐⭐ classic from Binary Search, Strings and Recursion done |
-| **Sheet count after Dec 5** | About 182 / 495 (Permutations is not on the sheet, so it adds nothing to the count) |
-| **Big goal** | All core easy/medium done by **Jan 8**. Jan 9 is a birthday, so no DSA |
+| **By Dec 8** | Every ⭐⭐⭐ classic from Binary Search, Strings and Recursion done |
+| **Sheet count after Dec 8** | About 182 / 495 (Permutations is not on the sheet, so it adds nothing to the count) |
+| **Big goal** | All core easy/medium done by **Jan 11** (shifted 3 days from Jan 8). Jan 9 is a birthday, so no DSA |
 
 **Importance key:** ⭐⭐⭐ must-know classic (solve it, then re-solve it cold) · ⭐⭐ should-know · ⭐ nice-to-have
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 📅 Day 1 · Mon, Dec 1 · Binary Search on Answers
+## 📅 Day 1 · Fri, Dec 4 · Binary Search on Answers
 
 **Pattern of the day:** binary search on the answer. Pick a value, check if it's feasible, then shrink the range.
 
@@ -68,7 +68,7 @@
 
 ---
 
-## 📅 Day 2 · Tue, Dec 2 · Strings + Pow
+## 📅 Day 2 · Sat, Dec 5 · Strings + Pow
 
 - [ ] ⭐ **Remove Outermost Parentheses**
   - *Think:* What does a depth counter tell you?
@@ -86,7 +86,7 @@
 
 ---
 
-## 📅 Day 3 · Wed, Dec 3 · Recursion: implementation + subsequences
+## 📅 Day 3 · Sun, Dec 6 · Recursion: implementation + subsequences
 
 > 🎥 Watch **"Learn All Patterns of Subsequences (Theory)"** first. It doesn't count toward the 5.
 
@@ -106,7 +106,7 @@
 
 ---
 
-## 📅 Day 4 · Thu, Dec 4 · Subsets and Combinations
+## 📅 Day 4 · Mon, Dec 7 · Subsets and Combinations
 
 - [ ] ⭐⭐ **Count all subsequences with sum K**
   - *Think:* How is this different from the problem on Day 3?
@@ -124,7 +124,7 @@
 
 ---
 
-## 📅 Day 5 · Fri, Dec 5 · Backtracking classics
+## 📅 Day 5 · Tue, Dec 8 · Backtracking classics
 
 - [ ] ⭐⭐ **Combination Sum III**
   - *Think:* How do you cap both the size and the sum?
@@ -140,13 +140,13 @@
 **Pattern notes:**
 -
 
-✅ **Recursion easy/medium is done after today** (apart from the deferred list below). Combination Sum I was already ticked.
+✅ **Recursion easy/medium is done after Day 5** (apart from the deferred list below). Combination Sum I was already ticked.
 
 ---
 
 ## 🗂 Deferred and parked
 
-### Deferred (low value, moved to the Jan 10-12 buffer)
+### Deferred (low value, moved to the January buffer)
 
 | Problem | Why |
 |---|---|
@@ -155,7 +155,7 @@
 | Sum of Beauty of All Substrings | ⭐, rarely asked |
 | Split Array: Largest Sum | Same pattern as Painter's Partition |
 
-### Parked hards (January pass, not before Jan 10)
+### Parked hards (January pass, not before Jan 12)
 
 | Topic | Problems |
 |---|---|
@@ -170,11 +170,11 @@
 
 | Day | Date | Planned | Done | ⭐⭐⭐ solved | Stuck on | Hints used |
 |---|---|---|---|---|---|---|
-| 1 | Dec 1 | 5 | | /1 | | |
-| 2 | Dec 2 | 5 | | /1 | | |
-| 3 | Dec 3 | 5 | | /1 | | |
-| 4 | Dec 4 | 5 | | /3 | | |
-| 5 | Dec 5 | 5 | | /3 | | |
+| 1 | Dec 4 | 5 | | /1 | | |
+| 2 | Dec 5 | 5 | | /1 | | |
+| 3 | Dec 6 | 5 | | /1 | | |
+| 4 | Dec 7 | 5 | | /3 | | |
+| 5 | Dec 8 | 5 | | /3 | | |
 
 **⭐⭐⭐ classics this week (9):** Median of 2 Sorted Arrays · Longest Palindromic Substring · Generate Parentheses · Combination Sum II · Subsets I · Subsets II · Permutations · Word Search · Valid Parentheses
 
@@ -192,7 +192,7 @@ Problems where I needed a hint. Re-solve each from scratch the next day.
 
 ## ⏭ Up next
 
-**Sat, Dec 6: Linked List I (Fundamentals)**
+**Wed, Dec 9: Linked List I (Fundamentals)**
 Introduction to Singly LinkedList · Traversal in Linked List · Deletion in Linked List · Insertion in Linked List · Deletion of the head of LL
 
-Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_CLASSICS.md`). The plan is to finish its easy/medium problems by about Dec 12.
+Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_CLASSICS.md`). The plan is to finish its easy/medium problems by about Dec 15.
