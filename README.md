@@ -4,7 +4,7 @@
 
 ![Language](https://img.shields.io/badge/language-Java-orange)
 ![Sheet](https://img.shields.io/badge/Striver%20A2Z-158%2F495%20at%20start-blue)
-![Target](https://img.shields.io/badge/target-core%20by%20Jan%209-green)
+![Target](https://img.shields.io/badge/target-all%20E%2FM%20by%20Jan%2015-green)
 
 ## 📌 Contents
 
@@ -30,7 +30,7 @@
 | **Daily target** | Exactly 5 problems, in sheet order |
 | **By Dec 13** | Every ⭐⭐⭐ classic from Binary Search, Strings and Recursion done |
 | **Sheet count after Dec 13** | About 182 / 495 (Permutations is not on the sheet, so it adds nothing to the count) |
-| **Big goal** | **Jan 9** (birthday gift 🎂): every ⭐⭐⭐ and ⭐⭐ core easy/medium problem done, at about 5-6 a day from Dec 9. ⭐ problems and parked hards come after |
+| **Big goal** | **Jan 15**: every easy and medium problem on the sheet done, at about 6 a day from Dec 9. Jan 9 is a birthday, so no DSA. Hards come after |
 
 **Importance key:** ⭐⭐⭐ must-know classic (solve it, then re-solve it cold) · ⭐⭐ should-know · ⭐ nice-to-have
 
@@ -155,7 +155,7 @@
 | Sum of Beauty of All Substrings | ⭐, rarely asked |
 | Split Array: Largest Sum | Same pattern as Painter's Partition |
 
-### Parked hards (January pass, not before Jan 10)
+### Parked hards (January pass, not before Jan 16)
 
 | Topic | Problems |
 |---|---|
