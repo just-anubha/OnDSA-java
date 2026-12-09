@@ -196,3 +196,19 @@ Problems where I needed a hint. Re-solve each from scratch the next day.
 Introduction to Singly LinkedList · Traversal in Linked List · Deletion in Linked List · Insertion in Linked List · Deletion of the head of LL
 
 Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_CLASSICS.md`). The plan is to finish its easy/medium problems by about Dec 20.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/just-anubha/OnDSA-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/just-anubha/OnDSA-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/just-anubha/OnDSA-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+<!---LeetCode Topics End-->
