@@ -217,6 +217,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -229,6 +230,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
 ## Trie
@@ -243,4 +245,12 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
