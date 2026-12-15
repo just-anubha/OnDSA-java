@@ -237,6 +237,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/just-anubha/OnDSA-java/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +247,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/just-anubha/OnDSA-java/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -272,4 +274,8 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/just-anubha/OnDSA-java/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 <!---LeetCode Topics End-->
