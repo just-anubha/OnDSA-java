@@ -1,42 +1,29 @@
-
 class Solution {
-    public double myPow(double x, int n) {
 
+    public double myPow(double x, int n) {
         long N = n;
 
-        if (N == 0) {
-            return 1;
-        }
-
-        else if (N < 0) {
+        if (N < 0) {
             N = -N;
-            return 1.0 / myPow(x, N);
+            return 1.0 / power(x, N);
         }
 
-        else if (N % 2 == 0) {
-            double half = myPow(x, N / 2);
-            return half * half;
-        }
-
-        else {
-            return x * myPow(x, N - 1);
-        }
+        return power(x, N);
     }
 
-    public double myPow(double x, long n) {
+    public double power(double x, long n) {
 
         if (n == 0) {
             return 1;
         }
 
-        double half = myPow(x, n / 2);
-
-        if (n % 2 == 0) {
+        else if (n % 2 == 0) {
+            double half = power(x, n / 2);
             return half * half;
         }
 
         else {
-            return x * half * half;
+            return x * power(x, n - 1);
         }
     }
 }
