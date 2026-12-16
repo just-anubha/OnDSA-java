@@ -274,8 +274,13 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
+| [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/just-anubha/OnDSA-java/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
