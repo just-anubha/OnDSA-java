@@ -219,6 +219,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0022-generate-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/0022-generate-parentheses/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
@@ -235,6 +236,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0008-string-to-integer-atoi](https://github.com/just-anubha/OnDSA-java/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/just-anubha/OnDSA-java/tree/main/0014-longest-common-prefix/) | Easy |
+| [0022-generate-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/0022-generate-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -269,6 +271,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/0022-generate-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Math
@@ -287,6 +290,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/0022-generate-parentheses/) | Medium |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
