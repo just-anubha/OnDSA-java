@@ -207,6 +207,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0039-combination-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -296,8 +297,10 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0039-combination-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
 <!---LeetCode Topics End-->
