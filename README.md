@@ -265,6 +265,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,4 +314,5 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
