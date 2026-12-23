@@ -284,6 +284,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 ## Counting
@@ -293,6 +294,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
 ## Backtracking
@@ -312,6 +314,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
