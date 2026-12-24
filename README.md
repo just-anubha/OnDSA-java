@@ -300,6 +300,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
 ## Backtracking
@@ -321,6 +322,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
