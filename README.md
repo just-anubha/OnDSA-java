@@ -218,6 +218,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/just-anubha/OnDSA-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -262,6 +263,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -271,6 +273,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0061-rotate-list](https://github.com/just-anubha/OnDSA-java/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -332,6 +335,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0061-rotate-list](https://github.com/just-anubha/OnDSA-java/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0234-palindrome-linked-list/) | Easy |
@@ -343,4 +347,8 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
 <!---LeetCode Topics End-->
