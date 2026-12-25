@@ -268,6 +268,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/just-anubha/OnDSA-java/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0061-rotate-list](https://github.com/just-anubha/OnDSA-java/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -328,6 +329,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/just-anubha/OnDSA-java/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0061-rotate-list](https://github.com/just-anubha/OnDSA-java/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/just-anubha/OnDSA-java/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/just-anubha/OnDSA-java/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
