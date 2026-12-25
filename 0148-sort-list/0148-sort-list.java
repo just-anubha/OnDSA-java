@@ -7,10 +7,10 @@ class Solution {
             return head;
         }
 
-        ListNode mid = getMiddle(head);
+        ListNode middle = getmiddle(head);
 
-        ListNode right = mid.next;
-        mid.next = null;
+        ListNode right = middle.next;
+        middle.next = null;
 
         ListNode leftSorted = sortList(head);
         ListNode rightSorted = sortList(right);
@@ -18,8 +18,7 @@ class Solution {
         return merge2List(leftSorted, rightSorted);
     }
 
-    // Get middle
-    public ListNode getMiddle(ListNode head) {
+    public ListNode getmiddle(ListNode head) {
 
         ListNode slow = head;
         ListNode fast = head;
@@ -33,7 +32,6 @@ class Solution {
         return slow;
     }
 
-    // Merge two sorted linked lists
     public ListNode merge2List(ListNode left, ListNode right) {
 
         ListNode dummy = new ListNode(-1);
@@ -41,7 +39,7 @@ class Solution {
 
         while(left != null && right != null) {
 
-            if(left.val < right.val) {
+            if(left.val <= right.val) {
 
                 curr.next = left;
                 left = left.next;
