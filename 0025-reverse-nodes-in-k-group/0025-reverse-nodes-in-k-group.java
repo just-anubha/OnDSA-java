@@ -1,3 +1,4 @@
+
 class Solution {
 
     public ListNode reverseKGroup(ListNode head, int k) {
@@ -17,14 +18,14 @@ class Solution {
             }
 
             ListNode nextNode = knode.next;
-
             knode.next = null;
 
             ListNode newNode = reverse(temp);
 
             if(temp == head) {
                 head = newNode;
-            } else {
+            }
+            else {
                 prev.next = newNode;
             }
 
@@ -61,7 +62,6 @@ class Solution {
         while(curr != null) {
 
             ListNode front = curr.next;
-
             curr.next = prev;
 
             prev = curr;
