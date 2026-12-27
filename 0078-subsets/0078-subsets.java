@@ -1,35 +1,22 @@
-
-import java.util.*;
-
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
 
         List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> current = new ArrayList<>();
 
-        generate(0, nums, current, ans);
+        for(int i = 0; i < (1 << nums.length); i++) {
 
-        return ans;
-    }
+            List<Integer> list = new ArrayList<>();
 
-    public void generate(int index, int[] nums,
-                         List<Integer> current,
-                         List<List<Integer>> ans) {
+            for(int j = 0; j < nums.length; j++) {
 
-        // Base condition
-        if (index == nums.length) {
-            ans.add(new ArrayList<>(current));
-            return;
+                if((i & (1 << j)) != 0) {
+                    list.add(nums[j]);
+                }
+            }
+
+            ans.add(list);
         }
 
-        // Not Pick
-        generate(index + 1, nums, current, ans);
-
-        // Pick
-        current.add(nums[index]);
-        generate(index + 1, nums, current, ans);
-
-        // Backtrack
-        current.remove(current.size() - 1);
+        return ans;
     }
 }
