@@ -332,6 +332,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/just-anubha/OnDSA-java/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/just-anubha/OnDSA-java/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
