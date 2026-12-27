@@ -219,6 +219,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/just-anubha/OnDSA-java/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0148-sort-list](https://github.com/just-anubha/OnDSA-java/tree/main/0148-sort-list/) | Medium |
+| [0191-number-of-1-bits](https://github.com/just-anubha/OnDSA-java/tree/main/0191-number-of-1-bits/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -329,6 +330,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
+| [0191-number-of-1-bits](https://github.com/just-anubha/OnDSA-java/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
