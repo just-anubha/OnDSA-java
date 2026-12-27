@@ -300,6 +300,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0002-add-two-numbers](https://github.com/just-anubha/OnDSA-java/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/just-anubha/OnDSA-java/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -312,6 +313,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0025-reverse-nodes-in-k-group](https://github.com/just-anubha/OnDSA-java/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0050-powx-n](https://github.com/just-anubha/OnDSA-java/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0206-reverse-linked-list/) | Easy |
+| [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -327,6 +329,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
+| [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
