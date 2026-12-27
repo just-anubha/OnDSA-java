@@ -208,6 +208,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0040-combination-sum-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
+| [0136-single-number](https://github.com/just-anubha/OnDSA-java/tree/main/0136-single-number/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -330,6 +331,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | ------- | ------- |
 | [0078-subsets](https://github.com/just-anubha/OnDSA-java/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/just-anubha/OnDSA-java/tree/main/0090-subsets-ii/) | Medium |
+| [0136-single-number](https://github.com/just-anubha/OnDSA-java/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/just-anubha/OnDSA-java/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/just-anubha/OnDSA-java/tree/main/0231-power-of-two/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/just-anubha/OnDSA-java/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
