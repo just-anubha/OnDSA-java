@@ -231,6 +231,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/just-anubha/OnDSA-java/tree/main/0402-remove-k-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/just-anubha/OnDSA-java/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -246,6 +247,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0017-letter-combinations-of-a-phone-number](https://github.com/just-anubha/OnDSA-java/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/0022-generate-parentheses/) | Medium |
 | [0242-valid-anagram](https://github.com/just-anubha/OnDSA-java/tree/main/0242-valid-anagram/) | Easy |
+| [0402-remove-k-digits](https://github.com/just-anubha/OnDSA-java/tree/main/0402-remove-k-digits/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/just-anubha/OnDSA-java/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
@@ -292,6 +294,7 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 | [0225-implement-stack-using-queues](https://github.com/just-anubha/OnDSA-java/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/just-anubha/OnDSA-java/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/just-anubha/OnDSA-java/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0402-remove-k-digits](https://github.com/just-anubha/OnDSA-java/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/just-anubha/OnDSA-java/tree/main/0496-next-greater-element-i/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/just-anubha/OnDSA-java/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -381,5 +384,6 @@ Linked List is a 49-problem block with many ⭐⭐⭐ classics (see `INTERVIEW_C
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/just-anubha/OnDSA-java/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/just-anubha/OnDSA-java/tree/main/0496-next-greater-element-i/) | Easy |
 <!---LeetCode Topics End-->
